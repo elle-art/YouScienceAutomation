@@ -14,8 +14,8 @@ Placeholders in the template use the format `<<PLACEHOLDER>>` and are mapped fro
 - Install dependencies:
         pip install -r requirements.txt
 - Poppler Path (Need for createSummaryDocx.py -> getGraphsfromPDF.py)
-        1. Install from here: https://github.com/oschwartz10612/poppler-windows/releases
-        2. Edit line 17 in YSAutomationHandler.py POPPLER_PATH = [your install path]
+  - Install from here: https://github.com/oschwartz10612/poppler-windows/releases
+  - Edit line 17 in YSAutomationHandler.py POPPLER_PATH = [your install path]
 - Download students.csv and Individual Student Reports - YouScience from Google Drive
 
 ## Usage
